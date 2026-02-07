@@ -1,0 +1,32 @@
+class Calculator {
+
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int multiply(int a, int b) {
+        return a * b;
+    }
+
+    int square(int a) {
+        return a * a;
+    }
+}
+public class Lab01Question05 {
+    public static void main(String[] args) {
+
+        Calculator calculator = new Calculator();
+        int question1 = calculator.square(
+                calculator.add(
+                        calculator.multiply(3, 4),
+                        calculator.multiply(5, 7)
+                )
+        );
+        int question2 = calculator.add(
+                calculator.square(calculator.add(4, 7)),
+                calculator.square(calculator.add(8, 3))
+        );
+        System.out.println("1. " + question1);
+        System.out.println("2. " + question2);
+    }
+}
